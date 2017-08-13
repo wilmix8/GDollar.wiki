@@ -90,5 +90,9 @@ d)  GDollar -Advanced OOPS (CWE -Editor)
 
 e) GDollar -JSTAR  ; used  only  for  security   webdesign work without  internet connection.
 
+Note:
+=====
 
-Note: GDollar p.l  came   by Jesus christ wisdom.
+Kindly visit our url given below for more details about latest information updates...
+
+Gdollar Programming Tutorial URL: https://wilmixsolomon555.wixsite.com/jittutorial/gdollarprogrammingtutorial
